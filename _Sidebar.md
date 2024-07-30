@@ -1,8 +1,7 @@
 # Project BiasharaId
 
-Welcome to the BiasharaId wiki!
 
-## Table of Contents
+- [Home](#home)
 - [Getting Started](#getting-started)
   - [Installation](#installation)
   - [Prerequisites](#prerequisites)
