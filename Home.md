@@ -31,6 +31,16 @@ Follow these steps to get started with the project...
    https://github.com/kh3rld/biasharaid.git
    cd biasharaid
 
+2. **Download Dependencies**
+   ```sh
+   go mod tidy
+### First Run
+To run the project for the first time, follow these steps:
+1. ```sh
+   Go run . 3000
+2. 
+
+
 
 
 
