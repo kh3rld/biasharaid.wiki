@@ -68,23 +68,5 @@ Follow these steps to get started with the project...
    ```sh
    go mod tidy
 
-## Usage Guide
-### Running the Application
-1. **Navigate to the Project Directory**
-    ```sh
-   cd web
-2. **Run the application**
-   To start the server, execute the following command:
-
- Open a terminal and navigate to the directory containing the Go application.
-### First Run
-
-
-
-
-
-
-
-
 
 
