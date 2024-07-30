@@ -17,7 +17,25 @@ This project is designed to verify and validate Entrepreneurs giving them a digi
 ## Quick Start
 Follow these steps to get started with the project...
 
-### Installation
-1. Step 1: [Install Go](https://go.dev/doc/install)
+## Installation
+
+### Prerequisites
+
+1. Step 1: [Install Go](https://go.dev/doc/install) version 1.22.1 or later
+2. Step 1: [Git](https://git-scm.com/download/win)
+
+### Steps
+
+1. **Clone the Repository**:
+   ```sh
+   https://github.com/kh3rld/biasharaid.git
+   cd biasharaid
+
+
+
+
+
+
+
 
 
